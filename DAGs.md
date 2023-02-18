@@ -6,6 +6,9 @@ yum install python38
 ## WTForms                  3.0.1
 
 pip3 uninstall Jinja2
+pip3 install typing-extensions==3.10.0.0
+pip3 install MarkupSafe==2.0.1
+pip3 install wtforms==2.3.3
 
 airflow list_dags
 airflow trigger_dag <dag_id>
