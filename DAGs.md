@@ -6,6 +6,10 @@ yum install python38
 ## WTForms                  3.0.1
 
 pip3 uninstall Jinja2
+
+airflow list_dags
+airflow trigger_dag <dag_id>
+airflow list_tasks dag_id
 ```
 
 Working version
