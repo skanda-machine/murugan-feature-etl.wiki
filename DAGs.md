@@ -13,6 +13,7 @@ pip3 install wtforms==2.3.3
 airflow list_dags
 airflow trigger_dag <dag_id>
 airflow list_tasks dag_id
+airflow dag_state archive_ 2022-01-01
 ```
 
 Working version
