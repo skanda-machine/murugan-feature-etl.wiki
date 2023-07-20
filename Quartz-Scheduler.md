@@ -1,0 +1,2 @@
+- https://github.com/quartz-scheduler/quartz
+- https://tech.ebayinc.com/engineering/performance-tuning-on-quartz-scheduler/
